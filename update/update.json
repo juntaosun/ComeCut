@@ -1,11 +1,11 @@
 {
-  "version": "0.2.3",
-  "notes": "ComeCut 来剪 0.2.3 发布！",
-  "pub_date": "2026-11-03T00:00:00Z",
+  "version": "0.2.4",
+  "notes": "ComeCut 来剪 0.2.4 发布！",
+  "pub_date": "2026-11-30T00:00:00Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWU9zWStEc21RUEs2bnlaL1JZTHVtdGFKU2VUTUR1MjhQa3JnYWo2WEpiUW1FTmNSUzh2WkRjQWVJSGJSVE15V08rblpDNE1kOGdNSGx6Wm1qUm9NRitXSE9UMHkwS0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNzAyNzU5CWZpbGU6Q29tZUN1dF8wLjIuM194NjQtc2V0dXAuZXhlCjRNSVcyZ296d1owQmR5L2ViWmNOam5lbE5vem9qWWFta1JoSHc0d1JpK25PczdTWnRFUkcwUXRaWk9mQ0YrNFhCd013VmhDMnV5bllETjA1S2NqbUFBPT0K",
-      "url": "https://github.com/juntaosun/ComeCut/releases/download/v0.2.3/ComeCut_0.2.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUWU9zWStEc21RUElPTFI2VmduVXRUaXdrZFVhaGw5K3A0cnJ0TFY5b3BrZVd1ek5LNm5aNUtuMHFzUTF0d1FnT29yY0RBZk5iem5ONkQ4dnZ0c2RZMnBpc1JVeWpBY3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc1NTM1CWZpbGU6Q29tZUN1dF8wLjIuNF94NjQtc2V0dXAuZXhlCmprSlhtK1lzWEdSaVVSS1g0ejloOTNldUJUU29jNFQvcnNhdFd3U2QwTVE5QWFQRWdBWDVza2NsbEFBcm54eGR1eUFpQkt6a3ZhRFhnYmVJNW1CdUNRPT0K",
+      "url": "https://github.com/juntaosun/ComeCut/releases/download/v0.2.4/ComeCut_0.2.4_x64-setup.exe"
     }
   }
 }
