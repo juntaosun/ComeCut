@@ -33,6 +33,17 @@ Fully Automatic Video Translation: One-click workflow: Speech Recognition (ASR) 
 *   🎨 **Powerful Tools**: A full-featured editor right in your browser or desktop.
 *   👉 **Ultra-Fast Cutout**: Integrated cutout, one-click instant cutout, hair-level cutout!  
 *   👉 **GIF GIFs**: Integrated GIF export for one-click generation, enjoy playing with GIFs and emojis!  
+*   👉 **Chroma Key**: Instant green-screen keying—faster than any competing software!  
+*   👉 **Masking**: Professional-grade masking with support for multiple sets and various shapes; works for both videos and images!  
+*   👉 **Speed ​​Control**: Now supports multi-level speed adjustments for both video and audio!  
+*   👉 **Animation**: Apply a wide range of "In/Out/Loop" animations to videos, images, and subtitles!  
+*   👉 **Blending**: Adjust opacity with a choice of 16 different blend modes—covering all your everyday needs!  
+*   👉 **Mirroring**: Easily flip your footage horizontally or vertically!  
+*   👉 **Color Grading**: Cinematic-quality adjustments for color, brightness, and effects—includes HSL, curves, and color wheels!  
+*   👉 **Beat Detection**: Add beats to DJ or dance tracks to effortlessly create rhythm-synced videos!  
+*   👉 **AI Assistant 2.0**: A newly designed AI assistant to support you throughout your editing and creative process!  
+*   👉 **MCP**: Use MCP to integrate ChatGPT or Codex CLI for automated editing—endless fun!  
+*   👉 **Ultra-Compact**: A lightweight installation package (just over 10MB) with lightning-fast video export—small, speedy, and memory-efficient!  
 *   ⬇️ **Desktop version**: The desktop version (Windows) has been successfully compiled and is now available for download!      
 
 > To keep you up-to-date, the developer version is set to expire automatically after 30 days. 
