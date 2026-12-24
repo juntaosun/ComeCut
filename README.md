@@ -52,7 +52,7 @@ Fully Automatic Video Translation: One-click workflow: Speech Recognition (ASR) 
   <img src='./example/image06.jpg' width="80%" />
 </div>
 
-## ✨ 2026-10-05 Milestone: Fully automated voiceover and reduced package size;  
+## ✨ Milestone: Fully automated voiceover and reduced package size;  
 (1) Fully automated voiceover: We have achieved initial functionality to translate any video into Chinese or English voiceovers with a single click. The preview version now supports API integration via `audio.cpp` based on OpenAI's standard protocols; it supports cutting-edge TTS models such as index-tts2/2.5, Breeze-TTS2, OmniVoice, and Qwen3-ASR.  
 (2) Audio separation and restoration: this update adds "Separate Audio" and "Restore Audio" functions for video clips, accessible via the right-click menu on any clip.  
 (3) `audio.cpp` support: When you add a model, it automatically appears in the right-click menu (e.g., Qwen3-ASR, IndexTTS2.5).  
@@ -60,7 +60,7 @@ Fully Automatic Video Translation: One-click workflow: Speech Recognition (ASR) 
 
 (4) Reduced package size: I originally intended to integrate large, cutting-edge models directly, but the necessary dependencies caused the package size to balloon. Now, I have decoupled   them, using APIs for local calls instead. A truly brilliant idea!  
 
-## ✨ Your AI Assistant  
+## ✨ Your AI Assistant v2.0 
 
 I'm very pleased that AI assistant capabilities are finally highly integrated into video editing. It can help you find materials, edit, adjust volume, modify subtitles, translate subtitles, and generate images and videos using ComfyUI, all within the Agent chat.  
 
@@ -82,7 +82,7 @@ I'm very pleased that AI assistant capabilities are finally highly integrated in
 - You can delegate anything to it...  
 - This is your AI assistant; it can do everything!    
 
-> AI Assistant: Supports protocols such as Gemini and OpenAI, including Qwen 3.8, as well as local Ollam and LM Studio!  
+> AI Assistant: Supports protocols such as Gemini and OpenAI, including Qwen 3.8, as well as local Ollam and LM Studio, llama-cpp !  
 
 ---
 
@@ -139,6 +139,7 @@ Try the latest canary build directly in your browser:
 - 🤝 **Contributing**: We appreciate your interest! We recommend waiting for the project to stabilize before making major contributions.
 
 ## 👏 News
+- **[2026-12-25]** 🚀 **release v0.2.5** （Merry Chrismas!） 
 - **[2026-11-30]** 🚀 **release v0.2.4** 
 - **[2026-11-03]** 🚀 **release v0.2.3** 
 - **[2026-10-28]** 🚀 **release v0.2.2** 
