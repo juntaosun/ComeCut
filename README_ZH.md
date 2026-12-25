@@ -84,6 +84,18 @@
   
 > AI助手: 支持Gemini, OpenAI 等协议, 例如 Qwen3.8, 以及本地 Ollama 和 LM Studio , llama-cpp !  
 
+## ✨ MCP - ChatGPT 协作    
+
+<div align="center">
+  <img src='./example/chat01.jpg' width="80%" />
+</div>  
+
+> 如何使用 MCP 服务？ 
+- 开启 MCP 后, 在 ComeCut 中配置并启动 ChatGPT 桌面端。
+- 在 ChatGPT 中输入 `/MCP` 可以查看服务状态  `comecut`。
+- 在 ChatGPT 中输入，例如:  `"@comecut 查看项目属性"` 触发首轮调用!  
+- 后续按自然语言进行协作剪辑即可！ 
+
 ---
 
 ## ✨ AI 驱动的生态系统

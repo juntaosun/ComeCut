@@ -84,6 +84,20 @@ I'm very pleased that AI assistant capabilities are finally highly integrated in
 
 > AI Assistant: Supports protocols such as Gemini and OpenAI, including Qwen 3.8, as well as local Ollam and LM Studio, llama-cpp !  
 
+
+## ✨ MCP – ChatGPT Collaboration     
+
+<div align="center">
+  <img src='./example/chat01.jpg' width="80%" />
+</div>  
+
+> How do I use the MCP service?
+- Once MCP is enabled, configure and launch the ChatGPT desktop app within ComeCut.
+- Type `/MCP` in ChatGPT to check the service status `comecut`.
+- Trigger the initial call by entering a command in ChatGPT,for example: `"@comecut view project properties"`.
+- From there, simply continue collaborating on your edits using natural language!
+
+
 ---
 
 ## ✨ AI-Powered Ecosystem
