@@ -96,6 +96,15 @@
 - 在 ChatGPT 中输入，例如:  `"@comecut 查看项目属性"` 触发首轮调用!  
 - 后续按自然语言进行协作剪辑即可！ 
 
+
+配置示例:  `~/.codex/config.toml`  
+```
+[mcp_servers.comecut]
+url = "http://127.0.0.1:18989/mcp"
+http_headers = { Authorization = "Bearer XXXXXXX-key-XXXXXXX" }
+```
+> 其中 IP 和 key 在 ComeCut 中的 MCP 启动时设置.  
+
 ---
 
 ## ✨ AI 驱动的生态系统

@@ -98,6 +98,14 @@ I'm very pleased that AI assistant capabilities are finally highly integrated in
 - From there, simply continue collaborating on your edits using natural language!
 
 
+Configuration example:  `~/.codex/config.toml`  
+```
+[mcp_servers.comecut]
+url = "http://127.0.0.1:18989/mcp"
+http_headers = { Authorization = "Bearer XXXXXXX-key-XXXXXXX" }
+```
+> The IP and key are set when the MCP is launched within ComeCut.   
+
 ---
 
 ## ✨ AI-Powered Ecosystem
