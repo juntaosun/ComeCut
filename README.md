@@ -88,7 +88,7 @@ I'm very pleased that AI assistant capabilities are finally highly integrated in
 ## ✨ MCP – ChatGPT Collaboration     
 
 <div align="center">
-  <img src='./example/chat01.jpg' width="80%" />
+  <img src='./example/chat01.jpg' width="95%" />
 </div>  
 
 > How do I use the MCP service?
