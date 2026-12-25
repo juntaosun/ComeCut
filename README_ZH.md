@@ -87,7 +87,7 @@
 ## ✨ MCP - ChatGPT 协作    
 
 <div align="center">
-  <img src='./example/chat01.jpg' width="95%" />
+  <img src='./example/chat00.jpg' width="95%" />
 </div>  
 
 > 如何使用 MCP 服务？ 
