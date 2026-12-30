@@ -55,6 +55,8 @@ Fully Automatic Video Translation: One-click workflow: Speech Recognition (ASR) 
 *   👉 **Ultra-Compact**: A lightweight installation package (just over 10MB) with lightning-fast video export—small, speedy, and memory-efficient!  
 *   ⬇️ **Desktop version**: The desktop version (Windows) has been successfully compiled and is now available for download!      
 
+➡ Naturally, many features are still in the incubation phase, so bugs are inevitable. We are working quickly to make improvements—please feel free to leave a comment if you encounter any issues!  
+
 ---  
 <br>
 <div align="center">
