@@ -54,6 +54,11 @@
 *   👉 **极小体积**: 轻量 10M+ 安装包，极速视频导出！又小又快，还不占内存！
 *   ⬇️ **桌面版本**: 桌面版(Windows)已成功编译,现在可以下载使用了!    
 
+---  
+<br>
+<div align="center">
+  <img src='./example/comecut01.jpg' width="100%" />
+</div>  
 
 ## ✨ Your AI Assistant v2.0 （Beta）  
 

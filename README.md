@@ -54,6 +54,11 @@ Fully Automatic Video Translation: One-click workflow: Speech Recognition (ASR) 
 *   👉 **Ultra-Compact**: A lightweight installation package (just over 10MB) with lightning-fast video export—small, speedy, and memory-efficient!  
 *   ⬇️ **Desktop version**: The desktop version (Windows) has been successfully compiled and is now available for download!      
 
+---  
+<br>
+<div align="center">
+  <img src='./example/comecut01.jpg' width="100%" />
+</div>  
 
 ## ✨ Your AI Assistant v2.0 （Beta） 
 
