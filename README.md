@@ -48,6 +48,7 @@ Fully Automatic Video Translation: One-click workflow: Speech Recognition (ASR) 
 *   👉 **Subtitle Generation**: Automatically generate subtitles from audio or video using local, offline models!  
 *   👉 **Script Matching**: Input text or lyrics to automatically sync them to the timeline, matching content word-for-word!  
 *   👉 **Animated Lyrics**: Karaoke-style, word-by-word lyrics and dynamic, eye-catching animations (currently in development)!  
+*   👉 **Enhanced Transitions**: Select a clip to add a transition—the position is detected automatically, and you can easily adjust the duration using a slider!  
 
 *   👉 **AI Assistant 2.0**: A newly designed AI assistant to support you throughout your editing and creative process!  
 *   👉 **MCP**: Use MCP to integrate ChatGPT or Codex CLI for automated editing—endless fun!  
