@@ -41,26 +41,21 @@ Fully Automatic Video Translation: One-click workflow: Speech Recognition (ASR) 
 *   👉 **Mirroring**: Easily flip your footage horizontally or vertically!  
 *   👉 **Color Grading**: Cinematic-quality adjustments for color, brightness, and effects—includes HSL, curves, and color wheels!  
 *   👉 **Beat Detection**: Add beats to DJ or dance tracks to effortlessly create rhythm-synced videos!  
+
+*   👉 **Multilingual Support**: Simplified Chinese, Traditional Chinese, English, Japanese, Korean, and now Vietnamese!  
+*   👉 **Right-Click Menu**: A completely redesigned right-click menu for a better user experience!  
+*   👉 **Copy & Paste**: Easily copy and paste clips along the timeline—now fully supported!
+*   👉 **Subtitle Generation**: Automatically generate subtitles from audio or video using local, offline models!  
+*   👉 **Script Matching**: Input text or lyrics to automatically sync them to the timeline, matching content word-for-word!  
+*   👉 **Animated Lyrics**: Karaoke-style, word-by-word lyrics and dynamic, eye-catching animations (currently in development)!  
+
 *   👉 **AI Assistant 2.0**: A newly designed AI assistant to support you throughout your editing and creative process!  
 *   👉 **MCP**: Use MCP to integrate ChatGPT or Codex CLI for automated editing—endless fun!  
 *   👉 **Ultra-Compact**: A lightweight installation package (just over 10MB) with lightning-fast video export—small, speedy, and memory-efficient!  
 *   ⬇️ **Desktop version**: The desktop version (Windows) has been successfully compiled and is now available for download!      
 
-> To keep you up-to-date, the developer version is set to expire automatically after 30 days. 
 
-<div align="center">
-  <img src='./example/image06.jpg' width="80%" />
-</div>
-
-## ✨ Milestone: Fully automated voiceover and reduced package size;  
-(1) Fully automated voiceover: We have achieved initial functionality to translate any video into Chinese or English voiceovers with a single click. The preview version now supports API integration via `audio.cpp` based on OpenAI's standard protocols; it supports cutting-edge TTS models such as index-tts2/2.5, Breeze-TTS2, OmniVoice, and Qwen3-ASR.  
-(2) Audio separation and restoration: this update adds "Separate Audio" and "Restore Audio" functions for video clips, accessible via the right-click menu on any clip.  
-(3) `audio.cpp` support: When you add a model, it automatically appears in the right-click menu (e.g., Qwen3-ASR, IndexTTS2.5).  
-> https://github.com/0xShug0/audio.cpp  
-
-(4) Reduced package size: I originally intended to integrate large, cutting-edge models directly, but the necessary dependencies caused the package size to balloon. Now, I have decoupled   them, using APIs for local calls instead. A truly brilliant idea!  
-
-## ✨ Your AI Assistant v2.0 
+## ✨ Your AI Assistant v2.0 （Beta） 
 
 I'm very pleased that AI assistant capabilities are finally highly integrated into video editing. It can help you find materials, edit, adjust volume, modify subtitles, translate subtitles, and generate images and videos using ComfyUI, all within the Agent chat.  
 
@@ -85,7 +80,7 @@ I'm very pleased that AI assistant capabilities are finally highly integrated in
 > AI Assistant: Supports protocols such as Gemini and OpenAI, including Qwen 3.8, as well as local Ollam and LM Studio, llama-cpp !  
 
 
-## ✨ MCP – ChatGPT Collaboration     
+## ✨ MCP – ChatGPT Collaboration （Beta）      
 
 <div align="center">
   <img src='./example/chat00.jpg' width="95%" />
@@ -160,7 +155,8 @@ Try the latest canary build directly in your browser:
 - 💡 **Feedback**: Have an idea or found a bug? Open an [Issue](https://github.com/juntaosun/ComeCut/issues)!
 - 🤝 **Contributing**: We appreciate your interest! We recommend waiting for the project to stabilize before making major contributions.
 
-## 👏 News
+## 👏 News  
+- **[2026-12-30]** 🚀 **release v0.2.6**   
 - **[2026-12-25]** 🚀 **release v0.2.5** （Merry Chrismas!） 
 - **[2026-11-30]** 🚀 **release v0.2.4** 
 - **[2026-11-03]** 🚀 **release v0.2.3** 
