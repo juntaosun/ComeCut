@@ -164,6 +164,7 @@ Try the latest canary build directly in your browser:
 - 🤝 **Contributing**: We appreciate your interest! We recommend waiting for the project to stabilize before making major contributions.
 
 ## 👏 News  
+- **[2027-01-01]** 🚀 **release v0.2.7** （Happy New Year）
 - **[2026-12-30]** 🚀 **release v0.2.6**   
 - **[2026-12-25]** 🚀 **release v0.2.5** （Merry Chrismas!） 
 - **[2026-11-30]** 🚀 **release v0.2.4** 
